@@ -1,0 +1,6 @@
+window.PATTERNS={
+CLERK:{cycle:'13/2023 · Part I',time:90,positive:1,negative:.25,source:'https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement',sections:[['গণিত',30,['math']],['English',30,['english']],['General Studies',40,['science','history','geo','gk','polity','economy','current','wb']]]},
+CHSL:{cycle:'2025 · Tier I',time:60,positive:2,negative:.5,source:'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf',sections:[['গণিত',25,['math']],['রিজনিং',25,['reason']],['English',25,['english']],['General Awareness',25,['science','history','geo','gk','polity','economy','current']]]},
+WBP:{cycle:'2024 · Written examination',time:60,positive:1,negative:.25,source:'https://prb.wb.gov.in/uploads/recruitment/170973908876971.pdf',sections:[['গণিত',25,['math']],['রিজনিং',25,['reason']],['English',10,['english']],['General Awareness & GK',25,['science','history','geo','gk','polity','economy','current','wb']]]},
+RRB_D:{cycle:'CEN 08/2024 · CBT',time:90,positive:1,negative:1/3,indicative:true,source:'https://www.rrbcdg.gov.in/2024-08-level1.php',sections:[['গণিত',25,['math']],['রিজনিং',30,['reason']],['সাধারণ বিজ্ঞান',25,['science']],['General Awareness & Current Affairs',20,['history','geo','gk','polity','economy','current']]]}
+};

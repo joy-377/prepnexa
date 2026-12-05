@@ -1,0 +1,20 @@
+PREPNEXA | Bengali MCQ Practice — Preview v1
+=============================================
+
+এটি একটি working prototype, সম্পূর্ণ প্রকাশযোগ্য প্রশ্নব্যাংক নয়। PrepNexa নামটি অস্থায়ী; trademark/domain যাচাই করা হয়নি। AI service সংযুক্ত নেই।
+
+কীভাবে খুলবেন
+1. ZIP Extract All করুন। index.html ডাবল ক্লিক করে Chrome-এ খুলুন।
+2. যদি file:// থেকে dynamic script বা local storage সমস্যা হয়, Windows-এ এই folder-এ Terminal খুলে লিখুন: python -m http.server 8000
+3. Chrome-এ http://localhost:8000/ খুলুন। HTTPS/localhost-এ PWA, offline download এবং install পরীক্ষা করুন।
+4. Cloudflare Pages-এ index.html সহ ZIP-এর ভেতরের ফাইলগুলি site root-এ রাখুন; build command লাগবে না। এই demo-তে noindex রয়েছে। চূড়ান্ত যাচাইয়ের পরে noindex সরিয়ে production SEO চালু করুন।
+
+নমুনা প্রশ্ন: 101 (Math 12, Reasoning 12, বাকি 11টি subject-এ 7 করে)। 6টি original PYQ-pattern questions, WBPSC Clerkship 2024 S1-এর third-party transcription-এর question 31 ও 32-এর pattern reference; কোনো exact PYQ নয়। 95টি অন্যান্য original practice question। Current Affairs-এ 2023–25 dated examples, live current-affairs feed নয়। Exam tags প্রাথমিক editorial suitability, official occurrence নয়। Sample প্রশ্নগুলি production audit এখনও হয়নি।
+
+Features: 5-tab mobile navigation; topic/subtopic/50-question set grouping; daily 25, streak, resume; manual subject counts and random custom tests with topic selections; source/status/difficulty filters; instant practice or timed exam; shuffled options with original-answer mapping; mark/clear/review; negative marking; score and subject result; bookmarks, latest incorrect answers, unattempted, weak topics, mnemonic, search; local report export via backup; theme/font controls; offline/PWA setup.
+
+Official cycle configs: Clerkship 13/2023 Part I, SSC CHSL 2025 Tier I, WBP 2024 written, RRB Level-1 CEN 08/2024 (indicative section distribution). These are specific published cycles, not claims of latest 2026 rules. Remaining 13 exams have practice tags but no verified official test distribution yet. Mini Mock available when pool supports it; full mock disabled if insufficient. No exact PYQ licensed content included. PYQ section is functional but empty until verified records are added. No account, backend, ads, or cross-device sync. Report question is stored locally, not sent to a server.
+
+Data structure: data/catalog.js subject catalogue and exam names; data/patterns.js cycle-specific test configs; data/{subject}.js contains window.BANK[subject] arrays. build_bank.py regenerates only the demo bank, so do NOT run after adding production content. Keep stable IDs, four distinct options, correctOption A–D, bn content, optional detailedExplanation, whyOthersIncorrect null for maths, shortcut/mnemonic, examTags, universal (only for suitable subjects), pyqReferences, similarPyqReferences and repeatsCount. Add real reference only after validating exact source, locator, answer and reuse rights; source type and match should be explicit. Set catalogue count to actual bank length. Each subject is loaded on demand; cross-subject filters load all relevant banks in this version. Production scale should consider topic-level shards and IndexedDB if needed. Update service worker cache version for every release. Never overwrite the user's progress with demo data.
+
+QA: 101 unique IDs, 4 unique options, valid correctOption, shortcuts and three wrong-option explanations for non-math. JavaScript syntax checked. Browser navigation to local files and localhost is blocked in the build environment; core UI tested using an inline copy of the same HTML/CSS/JS/data at 390x844 with mocked localStorage. Tested subject/topic practice, answer reveal, bookmarks, next, submit, review, saved pool, manual custom exam, answer concealment, marking, question grid, mini mock, timer, resume, dark mode, no horizontal overflow, no JS page errors. PWA installation, actual service worker/offline cache and native storage across reload are not end-to-end verified. Test after hosting on HTTPS. No existing MedSpore files were modified.
