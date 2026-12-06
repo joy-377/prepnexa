@@ -1,0 +1,295 @@
+{
+  "version": "2.0.0",
+  "sourceFiles": [
+    {
+      "file": "PrepNexa-Current-Affairs-Part1-68.html",
+      "subject": "current",
+      "count": 68,
+      "sha256": "501563bc563a1c919c6fec0b45404dd0be1210b0aaf298a9e9203f91d6fbb494"
+    },
+    {
+      "file": "PrepNexa-Mathematics-1918.html",
+      "subject": "math",
+      "count": 1918,
+      "sha256": "75e92cc66723cfc1b0eed11391437e1f3756573359b89e726680847945cab35e"
+    },
+    {
+      "file": "PrepNexa-Mathematics-Part2-1529.html",
+      "subject": "math",
+      "count": 1529,
+      "sha256": "3d9924a6f052ae870df3d4b0872527eee4330cc022906534a4cfd342672831e5"
+    },
+    {
+      "file": "PrepNexa-Mathematics-Part3-1627.html",
+      "subject": "math",
+      "count": 1627,
+      "sha256": "75f12224a07607da4eef552cf5ebd68382d71a8ee8fe92ea343bee7a6e954fcd"
+    },
+    {
+      "file": "PrepNexa-Reasoning-Part1-1120.html",
+      "subject": "reason",
+      "count": 1120,
+      "sha256": "80df37c81aae6833e711f3f68f544e36e4feb9a88351974271124467de94e490"
+    },
+    {
+      "file": "PrepNexa-Static-GK-Part1-466.html",
+      "subject": "gk",
+      "count": 466,
+      "sha256": "f66f8c33a3a9efb35006cf48eaeab96135b4a158ae9e79688ffcdb27d351735e"
+    },
+    {
+      "file": "PrepNexa-West-Bengal-GK-1020.html",
+      "subject": "wb",
+      "count": 1020,
+      "sha256": "12f0431cd5b720a9989dabff3ae42f1418286793bab4e6056d90b5683ff44042"
+    },
+    {
+      "file": "PrepNexa-Bengali-Part1-1506.html",
+      "subject": "bengali",
+      "count": 1506,
+      "sha256": "28919188edbceab83daa206b3b2c54734cda3886e2603c45fac997e379a07442"
+    },
+    {
+      "file": "PrepNexa-Computer-Part1-1000.html",
+      "subject": "computer",
+      "count": 1000,
+      "sha256": "2b8f44720904c977973cddc87c68ee99e8c0098db942ef27e1101584161276b5"
+    },
+    {
+      "file": "PrepNexa-Economics-Part1-735.html",
+      "subject": "economy",
+      "count": 735,
+      "sha256": "9ef8e0aab2190d13a5943c97d7cd1f032ab79d5aeabf6c5dffbed7e4cffd7854"
+    },
+    {
+      "file": "PrepNexa-English-Part1-1009.html",
+      "subject": "english",
+      "count": 1009,
+      "sha256": "bab66edc4e0eef0d55814ea10c15d73dba7397a3998fe03170348371749e7dfa"
+    },
+    {
+      "file": "PrepNexa-General-Science-Part1-819.html",
+      "subject": "science",
+      "count": 819,
+      "sha256": "fb6941aebb27d75d1750346025c6c4272991c3276a133350f28df2cfe84e709b"
+    },
+    {
+      "file": "PrepNexa-General-Science-Part2-476.html",
+      "subject": "science",
+      "count": 476,
+      "sha256": "b79c0b4fa5476f8288ca1ffdaad9243229b863b4d1a3187c7e583820bdbc35e2"
+    },
+    {
+      "file": "PrepNexa-Geography-Part1-780.html",
+      "subject": "geo",
+      "count": 780,
+      "sha256": "91ae07e1f04cf03e79ea82fa28bf79f3af5a8b409f6798538c82f6f7bf1ab5d6"
+    },
+    {
+      "file": "PrepNexa-History-Part1-780.html",
+      "subject": "history",
+      "count": 780,
+      "sha256": "ca4df09585961a26cda09af18b797dd566562f4dbb247a2de6c659712e8bf84d"
+    },
+    {
+      "file": "PrepNexa-Polity-Part1-720.html",
+      "subject": "polity",
+      "count": 720,
+      "sha256": "ce88de0f610d264f080a06b487b097429bcd9802a5c85325698e5fed938b48b5"
+    },
+    {
+      "file": "PrepNexa-Reasoning-Part2-1120.html",
+      "subject": "reason",
+      "count": 1120,
+      "sha256": "0dcb558f70ad39752e8f1dce7c5407ed818810b380a9f1be5e89514064062f34"
+    },
+    {
+      "file": "PrepNexa-Reasoning-Part3-1568.html",
+      "subject": "reason",
+      "count": 1568,
+      "sha256": "c1d002f7cc9f42118a07b662841f46dbedc0e28f3d9c4e72a6e5ba07effbb5f3"
+    }
+  ],
+  "sourceFileCount": 18,
+  "questionCount": 18261,
+  "uniqueIds": 18261,
+  "duplicateTextAndFigure": 0,
+  "invalidOptions": 0,
+  "figureQuestions": 374,
+  "similarPatternQuestions": 465,
+  "exactPYQ": 0,
+  "normalizedExamTagsQuestions": 1554,
+  "coverage": [
+    {
+      "subject": "math",
+      "name": "গণিত",
+      "count": 5074,
+      "target": 8000,
+      "topics": 23,
+      "coveredTopics": 23,
+      "subtopics": 158,
+      "coveredSubtopics": 155,
+      "missingSubtopics": [
+        {
+          "id": "math-t22-s02",
+          "name": "বার গ্রাফ"
+        },
+        {
+          "id": "math-t22-s03",
+          "name": "লাইন গ্রাফ"
+        },
+        {
+          "id": "math-t22-s05",
+          "name": "মিশ্র ডেটা"
+        }
+      ],
+      "microtopics": 243
+    },
+    {
+      "subject": "reason",
+      "name": "রিজনিং",
+      "count": 3808,
+      "target": 6500,
+      "topics": 17,
+      "coveredTopics": 17,
+      "subtopics": 112,
+      "coveredSubtopics": 112,
+      "missingSubtopics": [],
+      "microtopics": 336
+    },
+    {
+      "subject": "science",
+      "name": "সাধারণ বিজ্ঞান",
+      "count": 1295,
+      "target": 5000,
+      "topics": 16,
+      "coveredTopics": 16,
+      "subtopics": 107,
+      "coveredSubtopics": 107,
+      "missingSubtopics": [],
+      "microtopics": 245
+    },
+    {
+      "subject": "history",
+      "name": "ইতিহাস",
+      "count": 780,
+      "target": 3500,
+      "topics": 13,
+      "coveredTopics": 13,
+      "subtopics": 84,
+      "coveredSubtopics": 84,
+      "missingSubtopics": [],
+      "microtopics": 84
+    },
+    {
+      "subject": "geo",
+      "name": "ভূগোল",
+      "count": 780,
+      "target": 3500,
+      "topics": 11,
+      "coveredTopics": 11,
+      "subtopics": 68,
+      "coveredSubtopics": 68,
+      "missingSubtopics": [],
+      "microtopics": 68
+    },
+    {
+      "subject": "english",
+      "name": "English",
+      "count": 1009,
+      "target": 3500,
+      "topics": 10,
+      "coveredTopics": 10,
+      "subtopics": 66,
+      "coveredSubtopics": 66,
+      "missingSubtopics": [],
+      "microtopics": 67
+    },
+    {
+      "subject": "gk",
+      "name": "সাধারণ জ্ঞান",
+      "count": 466,
+      "target": 3500,
+      "topics": 10,
+      "coveredTopics": 10,
+      "subtopics": 58,
+      "coveredSubtopics": 58,
+      "missingSubtopics": [],
+      "microtopics": 58
+    },
+    {
+      "subject": "polity",
+      "name": "ভারতীয় রাষ্ট্রব্যবস্থা",
+      "count": 720,
+      "target": 2500,
+      "topics": 10,
+      "coveredTopics": 10,
+      "subtopics": 60,
+      "coveredSubtopics": 60,
+      "missingSubtopics": [],
+      "microtopics": 60
+    },
+    {
+      "subject": "wb",
+      "name": "পশ্চিমবঙ্গ GK",
+      "count": 1020,
+      "target": 2500,
+      "topics": 8,
+      "coveredTopics": 8,
+      "subtopics": 50,
+      "coveredSubtopics": 50,
+      "missingSubtopics": [],
+      "microtopics": 119
+    },
+    {
+      "subject": "bengali",
+      "name": "বাংলা",
+      "count": 1506,
+      "target": 2500,
+      "topics": 9,
+      "coveredTopics": 9,
+      "subtopics": 58,
+      "coveredSubtopics": 58,
+      "missingSubtopics": [],
+      "microtopics": 60
+    },
+    {
+      "subject": "economy",
+      "name": "অর্থনীতি",
+      "count": 735,
+      "target": 1500,
+      "topics": 6,
+      "coveredTopics": 6,
+      "subtopics": 35,
+      "coveredSubtopics": 35,
+      "missingSubtopics": [],
+      "microtopics": 35
+    },
+    {
+      "subject": "computer",
+      "name": "কম্পিউটার",
+      "count": 1000,
+      "target": 1500,
+      "topics": 7,
+      "coveredTopics": 7,
+      "subtopics": 37,
+      "coveredSubtopics": 37,
+      "missingSubtopics": [],
+      "microtopics": 41
+    },
+    {
+      "subject": "current",
+      "name": "সাম্প্রতিক ঘটনাবলি",
+      "count": 68,
+      "target": 1000,
+      "topics": 6,
+      "coveredTopics": 6,
+      "subtopics": 25,
+      "coveredSubtopics": 25,
+      "missingSubtopics": [],
+      "microtopics": 25
+    }
+  ],
+  "auditScope": "Integration and structural validation only; no independent factual or semantic duplicate audit. Source references retained, not re-verified.",
+  "blueprintTarget": 45000
+}

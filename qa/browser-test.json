@@ -1,0 +1,17 @@
+{
+  "viewport": "390x844",
+  "passed": [
+    "Home counts and 13 subjects",
+    "Blueprint navigation + empty subtopic",
+    "Microtopic navigation",
+    "Diagram and all four figure options on 390px",
+    "Answer feedback, save, submit and diagram review",
+    "Current Affairs ID lookup, progress and session resume",
+    "Custom filters, timed test, hidden answers, mark and palette",
+    "Timed test scoring",
+    "CHSL full mock pool",
+    "Dark mode"
+  ],
+  "errors": [],
+  "mode": "inline production assets in Chromium; localhost blocked; PWA not end-to-end tested"
+}
