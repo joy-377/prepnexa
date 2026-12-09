@@ -1,0 +1,61 @@
+{
+  "tests": [
+    {
+      "viewport": "320x720",
+      "layout": {
+        "doc": 320,
+        "win": 320,
+        "header": 320,
+        "cols": "144.5px 144.5px",
+        "firstCard": 325.234375
+      }
+    },
+    {
+      "viewport": "390x844",
+      "layout": {
+        "doc": 390,
+        "win": 390,
+        "header": 390,
+        "cols": "179.5px 179.5px",
+        "firstCard": 330.5
+      }
+    },
+    {
+      "viewport": "768x1024",
+      "layout": {
+        "doc": 768,
+        "win": 768,
+        "header": 768,
+        "cols": "240px 240px 240px",
+        "firstCard": 379.265625
+      }
+    },
+    {
+      "viewport": "1024x768",
+      "layout": {
+        "doc": 1024,
+        "win": 1024,
+        "header": 1024,
+        "cols": "323.094px 323.094px 323.094px",
+        "firstCard": 391.890625
+      }
+    },
+    {
+      "viewport": "1440x900",
+      "layout": {
+        "doc": 1440,
+        "win": 1440,
+        "header": 1440,
+        "cols": "340.203px 340.203px 340.203px 340.203px",
+        "firstCard": 399.90625
+      }
+    },
+    "Sidebar, profile name, emoji, theme",
+    "Subject > topic > subtopic > real question > answer > saved",
+    "13 mastery rows, live progress",
+    "Image MCQ section loads actual visual reasoning bank",
+    "Custom QBank loaded with all real bank files"
+  ],
+  "errors": [],
+  "scope": "Chromium about:blank with inline production files; bank scripts preloaded and hero SVG data URL for test only. Network and PWA unavailable in sandbox. Live cloud deployment not tested."
+}

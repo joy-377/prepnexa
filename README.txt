@@ -1,29 +1,19 @@
-PREPNEXA — Question Bank v2 | 06 December 2026
+EXAMHEAL — RELEASE 1.0 | 9 December 2026
 ================================================
+Complete Cloudflare Pages static-site package. GitHub repo stays joy-377/prepnexa.
+Local working folder: D:\WebProjects\Examheal
+Production URL: https://examheal.pages.dev/
 
-QUICK START (Windows / GitHub / Cloudflare Pages)
-1. ZIP Extract All. index.html must be at the root of the website, next to app.js, style.css, data/, icons/ and sw.js.
-2. For a local preview: open index.html in Chrome. If dynamic file loading is restricted, open Terminal inside this folder and run:
-   python -m http.server 8000
-   Then open http://localhost:8000/ in Chrome.
-3. Cloudflare Pages: upload these extracted files or push them to the GitHub repository root. Framework preset: None. No build command. Output directory: repository root (.) for this layout. Do not upload the ZIP as a single repository file.
-4. Once deployed, open the HTTPS site and refresh. If an old service worker is active, close old tabs, reopen, and use Ctrl+Shift+R. The cache name has been updated. Settings > Offline question bank download saves the subject files for offline use. Test the download, install and offline reload on the actual HTTPS site.
+DEPLOYMENT
+1. Back up the existing local repository. Do NOT delete or replace its hidden .git folder.
+2. Extract ZIP into the existing folder. Overwrite matching site files; do not copy a nested root folder. Keep Git history and existing Google verification file (if present).
+3. GitHub Desktop: review changes, commit, Push origin to main.
+4. Cloudflare Pages uses Framework None, build command exit 0, output ., root empty. Watch successful production deployment. Verify live homepage and ads.txt in Incognito.
+5. Check https://examheal.pages.dev/robots.txt and /sitemap.xml and /privacy-policy/; submit sitemap to Google Search Console. If the live URL differs from examheal.pages.dev, update all canonical URLs/sitemap/robots before submitting.
+6. Verify publisher ID against your AdSense account: ca-pub-5839775677116272. Root ads.txt and meta/script are included (copied from MedSpore). AdSense dashboard site approval and consent/CMP setup are manual; configure privacy policy URL /privacy-policy/ and required regional consent before enabling ads. No ad slots were manually inserted. Keep Auto ads off until consent and placements are reviewed, especially quiz/test screens. Approval is not guaranteed.
 
-CONTENT
-18 original HTML question banks integrated into 13 subject JS files. Total: 18,261 unique MCQs. The old 101 sample questions are not included. All original question IDs, question text, options, answer keys and explanations retained. Original question/option diagrams retained (374 questions with figureSvg). 465 questions have existing similar-PYQ references, not independently reverified; no exact PYQs in this release. Exam tags indicate practice relevance, not actual exam occurrence. Current Affairs is a dated bank, not an automatically updated feed.
+CONTENT AND FEATURES
+18,261 original bank records across 13 subjects; all original data/*.js byte-identical, IDs and answers unchanged. 146 populated topic pages, 13 subject pages, 171 sitemap URLs. 412 visual reasoning questions have a figure or figure options (374 have figureSvg). Full original question/topic/subtopic/microtopic, saved questions, exam/practice modes, custom tests, history, review, daily 25, local offline download, search. V5-style pastel subject cards with counts, top nav, menu drawer, mobile bottom nav, Study Toolkit, local emoji profile, settings, notifications and install entry points. Original SVG hero background local and offline-capable; real stock photo retrieval unavailable. No third-party image hotlink. Study guides (3), legal pages and editorial disclaimer included. The existing localStorage key prepnexa-v2 is intentionally retained for same-origin progress compatibility. No server account sync or scheduled push; inbox stores local messages. Reports save locally; use provided email link to send corrections. Contact address reused from MedSpore; confirm it is the intended ExamHeal support address.
 
-Full subject counts and original filenames/hashes: qa/integration-report.json.
-Master syllabus: qa/blueprint.json. Math lacks questions in three subtopics: bar graph, line graph, mixed data (the navigation still shows these with an honest empty state). All other Blueprint subtopics contain at least one question. Targets remain 45,000 overall; 26,739 questions remaining. The site is a complete functioning package of the current bank, not the completed 45,000 target.
-
-FEATURES
-Original mobile-first design and five tabs: Home, Practice, Tests, Revision, Progress. Topic > Subtopic > Micro-topic navigation; subject lazy loading; cross-subject search and custom tests load all relevant subject JS files. Daily 25, question bookmark, wrong answers, memory tricks, progress, custom practice and timed tests, answer review, mark for review, negative marks, exam-specific practice, source links. Inline SVG figures in question and choices. Dark mode, text-size controls, local progress backup/import, PWA manifest and versioned offline cache. Existing four notification-cycle mock configs retained (not claims of latest recruitment rules). Other exam patterns are marked pending. No backend, login, cross-device sync, or server report system; reports are stored locally and included in backup. No ads added.
-
-QA AND LIMITATIONS
-Integration validation: 18,261 distinct IDs, all question records map to Blueprint subject/topic/subtopic; four distinct options and valid key; zero exact same text+figure fingerprints within subjects. Figures passed restricted markup validation. Exam tag aliases and reference field names normalized; source material preserved. This is a structural audit, not independent verification of every fact, semantic duplicate, answer, explanation, or source license. Treat the question bank as a review release. Current Affairs and other factual content should be checked for accuracy before public release. Original noindex,nofollow remains in index.html during content review; after audit, remove the robots meta tag or change to index,follow to allow search indexing. No live deployment performed.
-
-Chromium 390x844 UI test with inline exact production assets passed 10 checks, including navigation, empty subtopics, diagram choices, feedback, save/review, Current Affairs ID lookup and session resume, custom filters, exam answer concealment, question navigator/scoring, CHSL mock availability, dark mode. Browser errors: zero in this test. Browser policy blocks localhost navigation in the build environment; true dynamic script network loading, native persistent storage across reload, install and offline service worker behavior must be tested after deployment. See qa/browser-test.json. JS syntax checked for all production scripts.
-
-Progress: v2 uses prepnexa-v2 localStorage key to avoid mapping old demo IDs to unrelated real questions. Old demo progress under prepnexa-v1 is not deleted. Exported backups may be imported, but only IDs present in the current bank are retained. Progress is per browser/device.
-
-FUTURE UPDATES
-Append reviewed questions to the appropriate data/<subject>.js window.BANK array. Keep IDs stable, sourceBatch/metadata and Blueprint IDs. Update data/catalog.js counts and SW cache version (also offline cache name in app.js). No demo generator included. Keep data files under hosting file-size limits. Do not publish unverified sources as exact PYQ. Do not overwrite real data with the prototype generator.
+QA / LIMITATIONS
+Node syntax checks, original data hash comparison, XML and static internal link validation, Chromium inline DOM testing at five widths (320, 390, 768, 1024, 1440). Actual app files and all bank scripts used, network external ads and service worker unavailable; live Cloudflare, Google indexing, PWA installation, real devices and end-to-end consent/AdSense were not tested. Full factual/rights audit of questions and official PYQ/source verification not performed. 3 math blueprint subtopics still lack questions. Existing exam patterns and current-affairs bank need current source verification. Existing site is public: public repository or static JS exposes bank files; privacy policy does not prevent copying. QA folder is for owner diagnostics and not included in sitemap; robots and headers do not make it private. Review sample content and legal disclosures before application. No actual changes made to GitHub/Cloudflare by the assistant.

@@ -1,0 +1,97 @@
+{
+  "questions": 18261,
+  "subjects": 13,
+  "topic_pages": 146,
+  "sitemap_urls": 171,
+  "bank_hashes": {
+    "math": "a8ee3b49b679e16fca6f72205fef2e5a75703d0d4803126a04756707469beb7e",
+    "reason": "2fad21776b97067c50db23f7c7cb2890bdd9edbd3a8f10b2f13b1bc0d7bd8379",
+    "science": "971cb105982de046f4144fb531a8a37614c3e09d39ffb1967fc720cf08f77be0",
+    "wb": "d426d2544e3320b4740535b8aa23e471510afed0532b1df5bfada858b37245f7",
+    "bengali": "3bdc1edf9504c14858d39145ece5991baf08257f416922dd20905183fd447666",
+    "english": "5f4c1770d320185eb9d73f76e791fe0a9eb7816eb1da69d6b6dab44221cf012b",
+    "history": "cd1cf5c93449d5bb6d8e27da379ef35e8b56dcc95260361997dcbe134ac588d2",
+    "geo": "6b0f8d12aeac9eae8f9e72abe7779342fb75625d8d33b4a9deb89f04e5c3d015",
+    "polity": "539bed52b755cd3e99e7d1cc62e853002cb3ac7f58278f505d2339fff9803931",
+    "economy": "7ca1b1c641adbdb7aef555a06ed579c9eda28df2e37e9d4f4909036d50bfc852",
+    "computer": "49469e8021d3e874d6fbd50753532d8a015d917cb18334cd21a1319d7075800a",
+    "gk": "21dd609efce0862b59946ef1bea874cf686d634d27c674559eca94cb57650152",
+    "current": "cc835b220e54b38cb72e1542a5d30d604e068e8dede4a687621c0545b6c969b1"
+  },
+  "coverage": {
+    "math": {
+      "questions": 5074,
+      "blueprint_topics": 23,
+      "populated_topics": 23
+    },
+    "reason": {
+      "questions": 3808,
+      "blueprint_topics": 17,
+      "populated_topics": 17
+    },
+    "science": {
+      "questions": 1295,
+      "blueprint_topics": 16,
+      "populated_topics": 16
+    },
+    "wb": {
+      "questions": 1020,
+      "blueprint_topics": 8,
+      "populated_topics": 8
+    },
+    "bengali": {
+      "questions": 1506,
+      "blueprint_topics": 9,
+      "populated_topics": 9
+    },
+    "english": {
+      "questions": 1009,
+      "blueprint_topics": 10,
+      "populated_topics": 10
+    },
+    "history": {
+      "questions": 780,
+      "blueprint_topics": 13,
+      "populated_topics": 13
+    },
+    "geo": {
+      "questions": 780,
+      "blueprint_topics": 11,
+      "populated_topics": 11
+    },
+    "polity": {
+      "questions": 720,
+      "blueprint_topics": 10,
+      "populated_topics": 10
+    },
+    "economy": {
+      "questions": 735,
+      "blueprint_topics": 6,
+      "populated_topics": 6
+    },
+    "computer": {
+      "questions": 1000,
+      "blueprint_topics": 7,
+      "populated_topics": 7
+    },
+    "gk": {
+      "questions": 466,
+      "blueprint_topics": 10,
+      "populated_topics": 10
+    },
+    "current": {
+      "questions": 68,
+      "blueprint_topics": 6,
+      "populated_topics": 6
+    }
+  },
+  "visual_reasoning": 412,
+  "factual_audit": "not performed in this release",
+  "internal_static_links_missing": 0,
+  "all_original_data_js_byte_identical": true,
+  "legal_pages": 6,
+  "study_guides": 3,
+  "hero_asset": "locally bundled SVG illustration; original requested photo could not be retrieved",
+  "contact_email_reused_from_medspore": true,
+  "adsense_publisher_matches_medspore_source": true
+}
