@@ -1,6 +1,6 @@
-const CACHE='examheal-v1-20261209';
+const CACHE='examheal-v2-20261210';
 const core=['./','./index.html','./style.css','./app.js','./data/catalog.js','./data/patterns.js','./manifest.webmanifest','./icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/study-hero.svg'];
-const scope=new URL(self.registration.scope);const banks=['math','reason','science','history','geo','english','gk','polity','wb','bengali','economy','computer','current'].map(x=>new URL('data/'+x+'.js',scope).href);
+const scope=new URL(self.registration.scope);const banks=['math','reason','science','history','geo','english','gk','polity','wb','bengali','economy','computer','current','hindi'].map(x=>new URL('data/'+x+'.js',scope).href);
 const cacheable=new Set([...core.map(x=>new URL(x,scope).href),...banks]);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(core)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('prepnexa-')||k.startsWith('examheal-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

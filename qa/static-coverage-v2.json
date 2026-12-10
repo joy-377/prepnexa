@@ -1,0 +1,79 @@
+{
+  "questions": 18361,
+  "unique_static_question_ids": 18361,
+  "solved_pages": 678,
+  "sitemap_urls": 853,
+  "subjects": {
+    "math": {
+      "questions": 5074,
+      "pages": 178,
+      "visual": 0
+    },
+    "reason": {
+      "questions": 3808,
+      "pages": 133,
+      "visual": 374
+    },
+    "science": {
+      "questions": 1295,
+      "pages": 51,
+      "visual": 0
+    },
+    "history": {
+      "questions": 780,
+      "pages": 31,
+      "visual": 0
+    },
+    "geo": {
+      "questions": 780,
+      "pages": 32,
+      "visual": 0
+    },
+    "english": {
+      "questions": 1009,
+      "pages": 37,
+      "visual": 0
+    },
+    "gk": {
+      "questions": 466,
+      "pages": 20,
+      "visual": 0
+    },
+    "polity": {
+      "questions": 720,
+      "pages": 29,
+      "visual": 0
+    },
+    "wb": {
+      "questions": 1020,
+      "pages": 38,
+      "visual": 0
+    },
+    "bengali": {
+      "questions": 1506,
+      "pages": 54,
+      "visual": 0
+    },
+    "economy": {
+      "questions": 735,
+      "pages": 28,
+      "visual": 0
+    },
+    "computer": {
+      "questions": 1000,
+      "pages": 36,
+      "visual": 0
+    },
+    "current": {
+      "questions": 68,
+      "pages": 6,
+      "visual": 0
+    },
+    "hindi": {
+      "questions": 100,
+      "pages": 5,
+      "visual": 0
+    }
+  },
+  "validation": "Local static coverage only; Googlebot actual fetch/index and editorial accuracy not verified."
+}

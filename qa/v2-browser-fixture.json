@@ -1,0 +1,97 @@
+{
+  "home_subjects": 14,
+  "header_profile_buttons": 1,
+  "desktop_home_overflow": false,
+  "sidebar_outside_closes": true,
+  "desktop_custom_columns": "655.516px 655.516px",
+  "custom_subject_choices": 14,
+  "custom_summary": "5 প্রশ্ন নির্বাচিত · নির্বাচিত pool-এ 5074 available। প্রতি বিষয়ের সংখ্যা নিজে নির্ধারণ করুন।",
+  "exam_cards": 18,
+  "per_exam": [
+    {
+      "exam": "WBSSC Group C",
+      "sets": 0
+    },
+    {
+      "exam": "WBSSC Group D",
+      "sets": 0
+    },
+    {
+      "exam": "WBPSC Clerkship",
+      "sets": 5
+    },
+    {
+      "exam": "WBPSC Food SI",
+      "sets": 0
+    },
+    {
+      "exam": "West Bengal Police",
+      "sets": 5
+    },
+    {
+      "exam": "Kolkata Police",
+      "sets": 5
+    },
+    {
+      "exam": "RRB Group D",
+      "sets": 5
+    },
+    {
+      "exam": "RRB NTPC (UG)",
+      "sets": 5
+    },
+    {
+      "exam": "RRB ALP",
+      "sets": 5
+    },
+    {
+      "exam": "RRB Technician",
+      "sets": 0
+    },
+    {
+      "exam": "RPF Constable",
+      "sets": 5
+    },
+    {
+      "exam": "SSC MTS",
+      "sets": 0
+    },
+    {
+      "exam": "SSC GD",
+      "sets": 5
+    },
+    {
+      "exam": "SSC CHSL",
+      "sets": 5
+    },
+    {
+      "exam": "SSC Stenographer",
+      "sets": 0
+    },
+    {
+      "exam": "SSC Selection Post",
+      "sets": 0
+    },
+    {
+      "exam": "ITI / Technical",
+      "sets": 0
+    },
+    {
+      "exam": "WB TET (practice tags)",
+      "sets": 0
+    }
+  ],
+  "playable_sets": 45,
+  "playable_exam_count": 9,
+  "hindi_mock_count": 5,
+  "mock_starts": true,
+  "mock_question_count": "WBPSC Clerkship · Mock 1\n1/100 · 0 answered\n90:00",
+  "mock_back_one_step": "WBPSC Clerkship",
+  "daily_direct": "আজকের ২৫টি MCQ\n1/25 · 0 answered",
+  "mobile_default_subjects_visible": 3,
+  "mobile_open_subjects_visible": 14,
+  "mobile_custom_overflow": false,
+  "mobile_home_overflow": false,
+  "js_errors": [],
+  "test_type": "Chromium in-memory fixture (preloaded banks and CSS; real network and PWA unavailable)"
+}

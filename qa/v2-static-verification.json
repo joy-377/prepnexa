@@ -1,0 +1,13 @@
+{
+  "bank_questions": 18361,
+  "static_unique_ids": 18361,
+  "static_solved_pages": 678,
+  "visual_question_count": 374,
+  "sitemap_urls": 853,
+  "static_link_checks": 18636,
+  "sitemap_urls_reachable_from_home_without_javascript": 853,
+  "missing_or_broken_internal_links": 0,
+  "max_html_bytes": 439997,
+  "coverage_percent": 100,
+  "limitations": "Local file checks, not real Googlebot or live Cloudflare."
+}
