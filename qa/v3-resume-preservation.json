@@ -1,0 +1,138 @@
+{
+  "production_reconciliation": {
+    "main_commit": "52eb74ec32fe9a4409ffe6dcbad645f3fc0649f5",
+    "previous_baseline_common_files_identical": 899,
+    "main_only_nonrelease_files": [
+      "README.md",
+      "build_bank.py"
+    ],
+    "production_sitemap_equals_v2": true
+  },
+  "old_ids": 18464,
+  "old_anchors_and_public_urls_preserved": 18464,
+  "old_ids_with_record_change_count": 34,
+  "old_ids_with_record_changes": [
+    "CA-000006",
+    "CA-000007",
+    "CA-000028",
+    "CA-000043",
+    "CA-000045",
+    "CA-000046",
+    "CA-000060",
+    "CA-000061",
+    "CA-000067",
+    "CA-000068",
+    "MATH-PRACTICE-002843",
+    "MATH-PRACTICE-002844",
+    "MATH-PRACTICE-002845",
+    "MATH-PRACTICE-002846",
+    "MATH-PRACTICE-002847",
+    "MATH-PRACTICE-002848",
+    "MATH-PRACTICE-002849",
+    "MATH-PRACTICE-002850",
+    "MATH-PRACTICE-002851",
+    "MATH-PRACTICE-002852",
+    "MATH-PRACTICE-002853",
+    "MATH-PRACTICE-002854",
+    "MATH-PRACTICE-002855",
+    "MATH-PRACTICE-002856",
+    "MATH-PRACTICE-002857",
+    "MATH-PRACTICE-002858",
+    "MATH-PRACTICE-002859",
+    "MATH-PRACTICE-002860",
+    "MATH-PRACTICE-002861",
+    "MATH-PRACTICE-002862",
+    "MATH-PRACTICE-002863",
+    "MATH-PRACTICE-002864",
+    "MATH-PRACTICE-002865",
+    "MATH-PRACTICE-002866"
+  ],
+  "previous_sitemap_urls_retained": 863,
+  "correct_keys_changed": 0,
+  "old_diagrams_changed": 0,
+  "new_questions": 233,
+  "source_counts": {
+    "history": 780,
+    "reason": 3808,
+    "bengali": 1506,
+    "polity": 720,
+    "gk": 697,
+    "current": 68,
+    "economy": 735,
+    "hindi": 205,
+    "math": 5074,
+    "science": 1295,
+    "english": 1009,
+    "wb": 1020,
+    "geo": 780,
+    "computer": 1000
+  },
+  "state_counts": {
+    "gk-bihar": 100,
+    "gk-up": 131
+  },
+  "bank_hashes": {
+    "history.js": {
+      "checkpoint_sha256": "cd1cf5c93449d5bb6d8e27da379ef35e8b56dcc95260361997dcbe134ac588d2",
+      "candidate_sha256": "cd1cf5c93449d5bb6d8e27da379ef35e8b56dcc95260361997dcbe134ac588d2"
+    },
+    "reason.js": {
+      "checkpoint_sha256": "2fad21776b97067c50db23f7c7cb2890bdd9edbd3a8f10b2f13b1bc0d7bd8379",
+      "candidate_sha256": "2fad21776b97067c50db23f7c7cb2890bdd9edbd3a8f10b2f13b1bc0d7bd8379"
+    },
+    "bengali.js": {
+      "checkpoint_sha256": "3bdc1edf9504c14858d39145ece5991baf08257f416922dd20905183fd447666",
+      "candidate_sha256": "3bdc1edf9504c14858d39145ece5991baf08257f416922dd20905183fd447666"
+    },
+    "polity.js": {
+      "checkpoint_sha256": "539bed52b755cd3e99e7d1cc62e853002cb3ac7f58278f505d2339fff9803931",
+      "candidate_sha256": "539bed52b755cd3e99e7d1cc62e853002cb3ac7f58278f505d2339fff9803931"
+    },
+    "gk.js": {
+      "checkpoint_sha256": "21dd609efce0862b59946ef1bea874cf686d634d27c674559eca94cb57650152",
+      "candidate_sha256": "21dd609efce0862b59946ef1bea874cf686d634d27c674559eca94cb57650152"
+    },
+    "current.js": {
+      "checkpoint_sha256": "cc835b220e54b38cb72e1542a5d30d604e068e8dede4a687621c0545b6c969b1",
+      "candidate_sha256": "024de81f5198ea0fe7c9d97c0f125b85b65c2427d57c5004538de250cc51a634"
+    },
+    "economy.js": {
+      "checkpoint_sha256": "7ca1b1c641adbdb7aef555a06ed579c9eda28df2e37e9d4f4909036d50bfc852",
+      "candidate_sha256": "7ca1b1c641adbdb7aef555a06ed579c9eda28df2e37e9d4f4909036d50bfc852"
+    },
+    "hindi.js": {
+      "checkpoint_sha256": "56ae734d92f8ea462d31c1c8991dfaaaa46491d25569c7ea41e0206ffbf0d3e0",
+      "candidate_sha256": "cd2df42a52381d47c373bb4fa954967baab8e311a856d7471e5ae09ab01fd3df"
+    },
+    "math.js": {
+      "checkpoint_sha256": "a8ee3b49b679e16fca6f72205fef2e5a75703d0d4803126a04756707469beb7e",
+      "candidate_sha256": "fd12f26dc9b8199dda578762a5047b22de202385133bb60c77603fbe47ebe0c6"
+    },
+    "science.js": {
+      "checkpoint_sha256": "971cb105982de046f4144fb531a8a37614c3e09d39ffb1967fc720cf08f77be0",
+      "candidate_sha256": "971cb105982de046f4144fb531a8a37614c3e09d39ffb1967fc720cf08f77be0"
+    },
+    "english.js": {
+      "checkpoint_sha256": "5f4c1770d320185eb9d73f76e791fe0a9eb7816eb1da69d6b6dab44221cf012b",
+      "candidate_sha256": "5f4c1770d320185eb9d73f76e791fe0a9eb7816eb1da69d6b6dab44221cf012b"
+    },
+    "gk-states.js": {
+      "checkpoint_sha256": "ae47ad096af7f193b05718480a95ee20110a1b2f44ba62485ea83eb77b2ca6bb",
+      "candidate_sha256": "02982c9b41e38f850a2a7323bf9c7941579c6e2ed4571b0fb389564f8076d001"
+    },
+    "wb.js": {
+      "checkpoint_sha256": "d426d2544e3320b4740535b8aa23e471510afed0532b1df5bfada858b37245f7",
+      "candidate_sha256": "d426d2544e3320b4740535b8aa23e471510afed0532b1df5bfada858b37245f7"
+    },
+    "geo.js": {
+      "checkpoint_sha256": "6b0f8d12aeac9eae8f9e72abe7779342fb75625d8d33b4a9deb89f04e5c3d015",
+      "candidate_sha256": "6b0f8d12aeac9eae8f9e72abe7779342fb75625d8d33b4a9deb89f04e5c3d015"
+    },
+    "computer.js": {
+      "checkpoint_sha256": "49469e8021d3e874d6fbd50753532d8a015d917cb18334cd21a1319d7075800a",
+      "candidate_sha256": "49469e8021d3e874d6fbd50753532d8a015d917cb18334cd21a1319d7075800a"
+    }
+  },
+  "ads_txt_unchanged": true,
+  "search_console_verification_tag_unchanged": true
+}

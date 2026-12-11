@@ -8,3 +8,5 @@
   Content-Type: text/plain; charset=UTF-8
 /sitemap.xml
   Content-Type: application/xml; charset=UTF-8
+/scripts/*
+  X-Robots-Tag: noindex, nofollow

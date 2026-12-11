@@ -1,0 +1,535 @@
+{
+  "perExam": [
+    {
+      "exam": "WBSSC_C",
+      "label": "WBSSC Group C",
+      "base": [
+        [
+          null,
+          60,
+          60
+        ],
+        [
+          null,
+          60,
+          60
+        ],
+        [
+          null,
+          60,
+          60
+        ],
+        [
+          null,
+          60,
+          60
+        ],
+        [
+          null,
+          60,
+          60
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "WBSSC_D",
+      "label": "WBSSC Group D",
+      "base": [
+        [
+          null,
+          40,
+          40
+        ],
+        [
+          null,
+          40,
+          40
+        ],
+        [
+          null,
+          40,
+          40
+        ],
+        [
+          null,
+          40,
+          40
+        ],
+        [
+          null,
+          40,
+          40
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "CLERK",
+      "label": "WBPSC Clerkship",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "FOOD",
+      "label": "WBPSC Food SI",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "WBP",
+      "label": "West Bengal Police",
+      "base": [
+        [
+          null,
+          85,
+          85
+        ],
+        [
+          null,
+          85,
+          85
+        ],
+        [
+          null,
+          85,
+          85
+        ],
+        [
+          null,
+          85,
+          85
+        ],
+        [
+          null,
+          85,
+          85
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "KP",
+      "label": "Kolkata Police",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "RRB_D",
+      "label": "RRB Group D",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "NTPC",
+      "label": "RRB NTPC (UG)",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "ALP",
+      "label": "RRB ALP",
+      "base": [
+        [
+          null,
+          75,
+          75
+        ],
+        [
+          null,
+          75,
+          75
+        ],
+        [
+          null,
+          75,
+          75
+        ],
+        [
+          null,
+          75,
+          75
+        ],
+        [
+          null,
+          75,
+          75
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "TECH",
+      "label": "RRB Technician",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "RPF",
+      "label": "RPF Constable",
+      "base": [
+        [
+          null,
+          120,
+          120
+        ],
+        [
+          null,
+          120,
+          120
+        ],
+        [
+          null,
+          120,
+          120
+        ],
+        [
+          null,
+          120,
+          120
+        ],
+        [
+          null,
+          120,
+          120
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "MTS",
+      "label": "SSC MTS",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "GD",
+      "label": "SSC GD",
+      "base": [
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ]
+      ],
+      "hindi": [
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ],
+        [
+          null,
+          80,
+          80
+        ]
+      ]
+    },
+    {
+      "exam": "CHSL",
+      "label": "SSC CHSL",
+      "base": [
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ],
+        [
+          null,
+          100,
+          100
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "STENO",
+      "label": "SSC Stenographer",
+      "base": [
+        [
+          null,
+          200,
+          200
+        ],
+        [
+          null,
+          200,
+          200
+        ],
+        [
+          null,
+          200,
+          200
+        ],
+        [
+          null,
+          200,
+          200
+        ],
+        [
+          null,
+          200,
+          200
+        ]
+      ],
+      "hindi": []
+    },
+    {
+      "exam": "SELECTION",
+      "label": "SSC Selection Post",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "ITI",
+      "label": "ITI / Technical",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "WB_TET",
+      "label": "WB TET (practice tags)",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "BSSC_INTER_PRELIMS",
+      "label": "BSSC Inter Level · Bihar GK",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "CSBC_BIHAR_CONSTABLE_WRITTEN",
+      "label": "Bihar Police Constable · Bihar GK",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "UP_PET",
+      "label": "UPSSSC PET · UP GK",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "UP_POLICE_CONSTABLE",
+      "label": "UP Police Constable · UP GK",
+      "base": [],
+      "hindi": []
+    },
+    {
+      "exam": "UP_JUNIOR_ASSISTANT",
+      "label": "UPSSSC Junior Assistant · UP GK",
+      "base": [],
+      "hindi": []
+    }
+  ],
+  "playableSets": 75,
+  "examCards": 23,
+  "examCardsWithPlayableSets": 14
+}

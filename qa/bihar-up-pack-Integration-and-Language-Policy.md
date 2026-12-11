@@ -1,0 +1,22 @@
+# ExamHeal integration and permanent regional language policy
+
+Authoritative starting point inspected: `ExamHeal-V3-Continuation-Review-Candidate.zip`, `data/gk-states.js` (231 existing state questions, including 100 Bihar and 131 UP).
+
+## Regional language routing
+- Bihar GK (`gk-bihar` / `BR`): `content.hi`, `content.en` only. Default Hindi; English toggle. No `content.bn` for these regional questions.
+- Uttar Pradesh GK (`gk-up` / `IN-UP`): `content.hi`, `content.en` only. Default Hindi; English toggle. No `content.bn` for these regional questions.
+- West Bengal GK (`wb`): `content.bn`, `content.en` only. Default Bengali; English toggle. No `content.hi`.
+- Do not duplicate records just because translations exist; one ID, one correct option, one progress history entry. Keep existing UI and universal/general subject policy unchanged unless expressly requested.
+- Existing V3 Bihar and UP records contain Hindi and Bengali rather than the requested Hindi and English. Translate them into English carefully and remove the Bengali field only after verifying all translated stems, options, explanations and answer alignment. Existing WB GK records need an English version where absent. Preserve every old ID, anchor, URL and progress reference. These legacy translations are NOT included in this question-only pack and have not been performed here.
+
+## Data merge
+1. Read the two JSON arrays. They match V3's `subject: gk`, `topic: gk-bihar` / `gk-up`, and region conventions. The new IDs are `GK-BR-B2-000001` through `GK-BR-B2-000750` and `GK-UP-B2-000001` through `GK-UP-B2-000750`. Do not renumber the old records.
+2. Append them once to `window.EXAMHEAL_STATE_QUESTIONS` in `data/gk-states.js` (or the current canonical equivalent). Check IDs before merging; don't append both JSON and HTML as independent question data.
+3. Register new subtopic and practice set IDs in the catalog. Map the existing exam IDs used here: Bihar `BSSC_INTER_PRELIMS`, `CSBC_BIHAR_CONSTABLE_WRITTEN`; UP `UP_PET`, `UP_POLICE_CONSTABLE`, `UP_JUNIOR_ASSISTANT`. These are relevance tags inherited from V3, not proof of official syllabus or past paper appearance. Verify exam-specific filtering and add other state exam tags only where appropriate.
+4. Audit every direct use of `q.content.bn` in app rendering, review, search, notes, reporting, question loading, and static generator. Use a regional language resolver, for example selected supported language, otherwise `hi` for BR/UP, `bn` for WB, then explicit supported fallback. Do not manufacture a Bengali field as a compatibility alias. For each locale, use the same option key and question ID.
+5. Keep the existing website design and features intact. Regenerate static solved pages using actual Hindi and English content from each new record, with correct `lang` attributes. Make both languages available without JS; do not serve bot-only text. Keep previous URLs and anchors unchanged; add new canonical set URLs and update internal links and sitemap. Preview HTML in this pack is only for review; do not publish it wholesale alongside generated production solved pages (avoid duplicate canonical content).
+6. Rebuild catalog counts from actual unique records and recalculate all subject/topic/subtopic counts. On the inspected V3 baseline, the arithmetic result after merging all 1,500 new records is 20,197 total questions, 850 Bihar and 881 UP. Confirm actual counts after merge; do not change existing content without validation.
+7. Verify test pools, translations, mobile navigation, static HTML coverage, sitemap, robots and canonical links in a preview deployment. Then approve release. No live files were modified by this pack.
+
+## Scope and caution
+The JSON includes quick explanations, distractor notes, and optional detailed explanations when applicable; not every question has a separate detailed explanation. Some generated distractor notes simply identify the correct relationship, rather than giving independent facts about each distractor. Census 2011 questions refer to the 2011 district boundaries; for UP the table has 71 census-era districts rather than the current 75. Avoid treating these counts as modern population estimates. State ODOP and PMFME ODOP are different schemes; Bihar questions name the 2024 PMFME list, UP questions refer to the state ODOP directory. Semantic duplicate detection and complete independent factual, translation and copyright review have not been completed.

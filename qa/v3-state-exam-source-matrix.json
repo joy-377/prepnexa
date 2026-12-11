@@ -1,0 +1,499 @@
+{
+  "bihar": {
+    "checkedOn": "2026-12-10",
+    "releaseScope": "Original Bihar State GK pilot: 20 bilingual questions, not full mocks or full recruitment coverage. Bengali is a study translation, never a declared official examination medium. Verify allotment and form separately; do not advertise past notifications as open recruitment.",
+    "exams": [
+      {
+        "id": "BSSC_INTER_PRELIMS",
+        "board": "Bihar Staff Selection Commission",
+        "label": "Second Inter Level Combined Competitive Examination (Preliminary)",
+        "cycle": "02/23(A), revised 2025",
+        "entryLevel": "Intermediate / 10+2 or equivalent; post-specific qualifications in recruitment table",
+        "stage": "preliminary written objective; main exam distinct",
+        "totalQuestions": 150,
+        "totalMarks": 600,
+        "totalMarksBasis": "150 × 4",
+        "durationMinutes": 135,
+        "correctMarks": 4,
+        "wrongMarks": -1,
+        "unansweredMarks": null,
+        "paperMedium": [
+          "hi",
+          "en"
+        ],
+        "controllingVersion": "English if the papers differ",
+        "officialSectionAllocation": null,
+        "sectionTiming": null,
+        "sections": [
+          {
+            "label": "General studies",
+            "topics": [
+              "Bihar/India/neighbours",
+              "current affairs",
+              "history and freedom movement including Bihar's role",
+              "culture",
+              "geography",
+              "economy",
+              "agriculture",
+              "natural resources",
+              "Constitution",
+              "political system",
+              "Panchayati Raj and community development"
+            ],
+            "suggestedExistingTopics": [
+              "gk",
+              "history",
+              "geo",
+              "economy",
+              "polity",
+              "current"
+            ],
+            "pilotTopic": "gk-bihar"
+          },
+          {
+            "label": "General science and mathematics",
+            "topics": [
+              "matric-level physics, chemistry, biology and geography",
+              "matric-level number system, fractions, core arithmetic, percentages, ratios, averages, interest, profit and loss"
+            ],
+            "suggestedExistingTopics": [
+              "science",
+              "math",
+              "geo"
+            ]
+          },
+          {
+            "label": "Mental ability",
+            "topics": [
+              "verbal and nonverbal reasoning, analogies, visual and spatial reasoning, numerical series and coding/decoding"
+            ],
+            "suggestedExistingTopics": [
+              "reason"
+            ]
+          }
+        ],
+        "officialSources": [
+          {
+            "url": "https://bssc.bihar.gov.in/Advertisement/02_23A_Advt.pdf#page=14",
+            "locator": "§7, pp. 14–15 of 17; eligibility in §2"
+          },
+          {
+            "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+            "locator": "13 January 2026 and 15 December 2025; time extensions/corrigendum, not pattern evidence"
+          }
+        ],
+        "mockStatus": "pattern verified, coverage pilot only; no full mocks produced in this handoff",
+        "allowedReferenceMaterials": {
+          "status": "Open book under the cited advertisement; recheck exam-day addenda",
+          "maximumPhysicalTextbooks": 3,
+          "approvedBoardTextbooksOnly": true,
+          "oneEach": [
+            "General studies",
+            "Mathematics",
+            "General science"
+          ],
+          "excluded": [
+            "guides",
+            "notes",
+            "photocopies",
+            "electronic devices"
+          ]
+        }
+      },
+      {
+        "id": "CSBC_BIHAR_CONSTABLE_WRITTEN",
+        "board": "Central Selection Board of Constable, Bihar",
+        "label": "Bihar Police and Bihar Special Armed Police Constable (Written)",
+        "cycle": "01/2025; final selection list published 27 May 2026",
+        "entryLevel": "Intermediate / 10+2 or stipulated equivalent; written test at class 10/matric level",
+        "stage": "written OMR qualifying for PET; written score not counted in final merit",
+        "totalQuestions": 100,
+        "totalMarks": 100,
+        "durationMinutes": 120,
+        "correctMarks": 1,
+        "wrongMarks": null,
+        "unansweredMarks": null,
+        "paperMedium": null,
+        "minimumQualifyingPercent": 30,
+        "officialSectionAllocation": null,
+        "sectionTiming": null,
+        "sections": [
+          {
+            "label": "Hindi",
+            "suggestedExistingTopics": [
+              "hindi"
+            ]
+          },
+          {
+            "label": "English",
+            "suggestedExistingTopics": [
+              "english"
+            ]
+          },
+          {
+            "label": "Mathematics",
+            "suggestedExistingTopics": [
+              "math"
+            ]
+          },
+          {
+            "label": "Social science",
+            "topics": [
+              "history",
+              "geography",
+              "civics",
+              "economics"
+            ],
+            "suggestedExistingTopics": [
+              "history",
+              "geo",
+              "polity",
+              "economy"
+            ]
+          },
+          {
+            "label": "General science",
+            "topics": [
+              "physics",
+              "chemistry",
+              "zoology",
+              "botany"
+            ],
+            "suggestedExistingTopics": [
+              "science"
+            ]
+          },
+          {
+            "label": "General knowledge and current affairs",
+            "suggestedExistingTopics": [
+              "gk",
+              "current"
+            ],
+            "pilotTopic": "gk-bihar"
+          }
+        ],
+        "officialSources": [
+          {
+            "url": "https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf#page=5",
+            "locator": "§6(a), p. 5; p. 2 §4(iii) for educational qualification"
+          },
+          {
+            "url": "https://csbc.bihar.gov.in/Advt/Syllabus%20-%2001-2025.pdf",
+            "locator": "Official written syllabus, 30 pages"
+          },
+          {
+            "url": "https://csbc.bihar.gov.in/Advt/Notice%20-%2012-06-2025.pdf#page=6",
+            "locator": "Notice §§4–5; sample OMR uses Hindi and English, but that does not verify exam-paper medium; no deduction rule located"
+          },
+          {
+            "url": "https://csbc.bihar.gov.in/",
+            "locator": "Results announcement dated 27 May 2026, Advt. 01/2025"
+          }
+        ],
+        "mockStatus": "not full mock ready; negative marks, paper medium, and per-section allocations were not independently established; use explicit practice label"
+      }
+    ],
+    "expandedPractice": {
+      "originalQuestions": 100,
+      "addedInThisPass": 80,
+      "localeVariants": [
+        "hi",
+        "bn"
+      ],
+      "fullMocks": 0
+    }
+  },
+  "uttarPradesh": {
+    "checkedDate": "2026-12-10",
+    "region": "IN-UP",
+    "noticeUse": "Past cycle practice reference only; do not use to announce recruitment, render purported official PYQs, or infer any unverified scoring.",
+    "questionPack": {
+      "originalQuestions": 131,
+      "addedInThisPass": 106,
+      "localeVariants": [
+        "hi",
+        "bn"
+      ],
+      "supports": "Regional practice only. PET has no named state quota. Junior Assistant has a 20-item UP GK section."
+    },
+    "exams": [
+      {
+        "id": "UP_PET",
+        "name": "UPSSSC Preliminary Eligibility Test",
+        "authority": "Uttar Pradesh Subordinate Services Selection Commission",
+        "cycle": "16-Exam/2026, 1 August 2026",
+        "stage": "Preliminary eligibility / screening, not any one post's recruitment mains",
+        "minEducation": "High school or equivalent; check section 7 for exact eligibility",
+        "scheme": {
+          "mode": "objective multiple choice",
+          "minutes": 120,
+          "totalQuestions": 100,
+          "totalMarks": 100,
+          "correctMark": 1,
+          "wrongPenalty": 0.25,
+          "sections": [
+            [
+              "Indian History",
+              5
+            ],
+            [
+              "Indian National Movement",
+              5
+            ],
+            [
+              "Geography",
+              5
+            ],
+            [
+              "Indian Economy",
+              5
+            ],
+            [
+              "Indian Constitution and Public Administration",
+              5
+            ],
+            [
+              "General Science",
+              5
+            ],
+            [
+              "Elementary Arithmetic",
+              5
+            ],
+            [
+              "General Hindi",
+              5
+            ],
+            [
+              "General English",
+              5
+            ],
+            [
+              "Logic and Reasoning",
+              5
+            ],
+            [
+              "Current Affairs",
+              10
+            ],
+            [
+              "General Awareness",
+              10
+            ],
+            [
+              "Unseen Hindi passages (two)",
+              10
+            ],
+            [
+              "Graph interpretation (two graphs)",
+              10
+            ],
+            [
+              "Table interpretation (two tables)",
+              10
+            ]
+          ]
+        },
+        "language": {
+          "officialPaperMedium": "Not independently established from this notice; Hindi comprehension and separate General Hindi/English sections are explicit",
+          "practiceLocales": [
+            "hi",
+            "bn"
+          ]
+        },
+        "sources": [
+          {
+            "title": "UPSSSC Advt 16-Exam/2026",
+            "url": "https://upsssc.gov.in/ViewPdf.aspx?tOQhA8AoFpUkdSk5J2hr0lU0H14+rIaUtQroTArbIsw=",
+            "locator": "Section 10, pp. 7–11",
+            "availability": "Commission host did not render in this session"
+          },
+          {
+            "title": "Board-issued notification PDF (mirror)",
+            "url": "https://gstmunshi.com/docs/upsssc-pet-2026-official-notification.pdf#page=7",
+            "locator": "Section 10, pp. 7–11",
+            "availability": "Primary document read from a mirror"
+          }
+        ],
+        "mockStatus": "pending_portfolio_parity",
+        "blockers": [
+          "Match all 15 sections from validated question pools before calling it a full mock.",
+          "Hindi comprehension, graph and table portions must preserve the required group/passage structure, not generic GK."
+        ],
+        "upGkApplicability": "Selected items fit relevant general awareness, history, geography, polity or environment; no UP GK quota in the notice."
+      },
+      {
+        "id": "UP_POLICE_CONSTABLE",
+        "name": "UP Police Civil Constable and Equivalent Posts",
+        "authority": "Uttar Pradesh Police Recruitment and Promotion Board",
+        "cycle": "Direct Recruitment 2025, written exam 8–10 June 2026",
+        "stage": "Written OMR stage; document scrutiny/PST and qualifying physical efficiency stages separately",
+        "minEducation": "Intermediate (Class 12) or equivalent, see advertisement §2.6 educational qualification",
+        "scheme": {
+          "mode": "offline objective OMR",
+          "minutes": 120,
+          "totalQuestions": 150,
+          "totalMarks": 300,
+          "correctMark": 2,
+          "wrongPenalty": null,
+          "sections": [
+            [
+              "General Knowledge",
+              null
+            ],
+            [
+              "General Hindi",
+              null
+            ],
+            [
+              "Numerical and Mental Ability",
+              null
+            ],
+            [
+              "Mental Aptitude, IQ and Reasoning Ability",
+              null
+            ]
+          ]
+        },
+        "language": {
+          "officialPaperMedium": "Not independently verified across the question booklet; General Hindi is a separate section",
+          "practiceLocales": [
+            "hi",
+            "bn"
+          ]
+        },
+        "sources": [
+          {
+            "title": "Board direct recruitment advertisement",
+            "url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONSTABLE-VIGYAPTIc7be0cc8-3365-471e-9237-447c528d341a.pdf#page=9",
+            "locator": "§3.1 (printed pp. 8–9), Appendix 1 (pp. 28–29)",
+            "availability": "Official PDF read"
+          },
+          {
+            "title": "UP Police Constable and Head Constable Service Fourth Amendment Rules 2025",
+            "url": "https://uppbpb.gov.in/FilesUploaded/RecruitmentRules/CONST%20NIYAMAWALI%2031-12-2025ecbbc37d-b2d3-4c72-b73d-ef9347b82168.pdf#page=2",
+            "locator": "§2, rule 15(2), pp. 1–2 of amendment, compare existing Column I with replacement Column II",
+            "availability": "Official PDF read"
+          },
+          {
+            "title": "Board final answer key notice, 31 July 2026",
+            "url": "https://www.uppbpb.gov.in/FilesUploaded/Notice/vig2_31072026f7873deb-f863-429b-8521-ca638d9af54a.pdf#page=1",
+            "locator": "Page 1, confirms written dates and six shifts",
+            "availability": "Official PDF read"
+          }
+        ],
+        "mockStatus": "practice_only_pending_cycle_scoring_and_distribution",
+        "blockers": [
+          "Appendix 1 gives 150/300 in aggregate, not prescribed counts for the four topics.",
+          "The December 2025 substituted civil-constable rule omits the old negative-marking line (it appears only in the existing-rule column). The 2025 advertisement and final answer-key notice reviewed do not explicitly state a numerical penalty. Do not carry over a penalty from an older cycle or set unknown to zero without locating the applicable exam instructions."
+        ],
+        "upGkApplicability": "Appendix 1 General Knowledge expressly includes UP education/culture/social practices, industries and other UP knowledge. Pack is supplemental, not the whole GK section."
+      },
+      {
+        "id": "UP_JUNIOR_ASSISTANT",
+        "name": "UPSSSC Junior Assistant / Typist-cum-Junior Clerk Main Exam",
+        "authority": "Uttar Pradesh Subordinate Services Selection Commission",
+        "cycle": "12-Exam/2024, 26 November 2024; PET-2023-linked recruitment",
+        "stage": "Main written exam; separate qualifying typing stage after written shortlist",
+        "minEducation": "Intermediate (Class 12) or equivalent. Check qualification for the relevant post, including computer certificate and typing conditions.",
+        "scheme": {
+          "mode": "single-shift objective multiple choice",
+          "minutes": 120,
+          "totalQuestions": 100,
+          "totalMarks": 100,
+          "correctMark": 1,
+          "wrongPenalty": 0.25,
+          "sections": [
+            [
+              "Hindi Knowledge and Writing Ability",
+              30
+            ],
+            [
+              "General Intelligence Test",
+              15
+            ],
+            [
+              "General Knowledge",
+              20
+            ],
+            [
+              "Computers, IT and relevant technologies",
+              15
+            ],
+            [
+              "Uttar Pradesh General Knowledge",
+              20
+            ]
+          ]
+        },
+        "language": {
+          "officialPaperMedium": "Entire written-paper medium not expressly verified from the cited appendix; Hindi knowledge is required. Qualifying typing speeds in notice: Hindi 25 wpm and English 30 wpm.",
+          "practiceLocales": [
+            "hi",
+            "bn"
+          ]
+        },
+        "sources": [
+          {
+            "title": "UPSSSC official portal",
+            "url": "https://upsssc.gov.in/Default.aspx",
+            "availability": "Official portal did not render in this session"
+          },
+          {
+            "title": "Board-issued advertisement and attached government scheme (mirror)",
+            "url": "https://download.oliveboard.in/pdf/UPSSSC-Junior-Assistant-Recruitment-2024-Official-Notification.pdf#page=29",
+            "locator": "Advt 12-Exam/2024; §8.2 and attached scheme pp. 29–31; File 47-3099/41/2021",
+            "availability": "Primary document read from a mirror"
+          }
+        ],
+        "mockStatus": "pending_sufficient_verified_pool",
+        "blockers": [
+          "UP GK pool exceeds 5 × 20 questions. Confirm and test remaining Hindi Writing, Computers/IT, GK, and reasoning eligibility plus actual language across full forms."
+        ],
+        "upGkApplicability": "The explicit 20-question UP part includes history, culture, geography, environment, economy, industry and state administration; both subtopics map."
+      }
+    ]
+  },
+  "publishedPractice": {
+    "BSSC_INTER_PRELIMS": {
+      "id": "BSSC_INTER_PRELIMS",
+      "name": "BSSC Inter Level · Bihar GK",
+      "source": "https://bssc.bihar.gov.in/Advertisement/02_23A_Advt.pdf#page=14",
+      "coverage": "regional_gk_practice_only",
+      "fullMocks": 0,
+      "questionCount": 100
+    },
+    "CSBC_BIHAR_CONSTABLE_WRITTEN": {
+      "id": "CSBC_BIHAR_CONSTABLE_WRITTEN",
+      "name": "Bihar Police Constable · Bihar GK",
+      "source": "https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf#page=5",
+      "coverage": "regional_gk_practice_only",
+      "fullMocks": 0,
+      "questionCount": 100
+    },
+    "UP_PET": {
+      "id": "UP_PET",
+      "name": "UPSSSC PET · UP GK",
+      "source": "https://upsssc.gov.in/",
+      "coverage": "regional_gk_practice_only",
+      "fullMocks": 0,
+      "questionCount": 131
+    },
+    "UP_POLICE_CONSTABLE": {
+      "id": "UP_POLICE_CONSTABLE",
+      "name": "UP Police Constable · UP GK",
+      "source": "https://uppbpb.gov.in/",
+      "coverage": "regional_gk_practice_only",
+      "fullMocks": 0,
+      "questionCount": 131
+    },
+    "UP_JUNIOR_ASSISTANT": {
+      "id": "UP_JUNIOR_ASSISTANT",
+      "name": "UPSSSC Junior Assistant · UP GK",
+      "source": "https://upsssc.gov.in/",
+      "coverage": "regional_gk_practice_only",
+      "fullMocks": 0,
+      "questionCount": 131
+    }
+  }
+}

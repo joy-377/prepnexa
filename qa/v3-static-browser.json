@@ -1,0 +1,62 @@
+{
+  "javascriptEnabled": false,
+  "scope": "Local candidate",
+  "results": [
+    {
+      "path": "/subjects/hindi/hindi-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t04/set-001/",
+      "width": 390,
+      "articles": 24,
+      "additional_hindi": 24,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-001/",
+      "width": 390,
+      "articles": 20,
+      "additional_hindi": 20,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-001/",
+      "width": 390,
+      "articles": 25,
+      "additional_hindi": 25,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t04/set-001/",
+      "width": 1440,
+      "articles": 24,
+      "additional_hindi": 24,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-001/",
+      "width": 1440,
+      "articles": 20,
+      "additional_hindi": 20,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-001/",
+      "width": 1440,
+      "articles": 25,
+      "additional_hindi": 25,
+      "status": 200
+    }
+  ]
+}

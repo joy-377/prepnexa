@@ -1,0 +1,94 @@
+{
+  "total_new": 1500,
+  "existing_state_questions": 231,
+  "states": {
+    "BR": {
+      "count": 750,
+      "subtopics": {
+        "Districts and administration": 127,
+        "Census 2011 and demography": 279,
+        "Art, literature and culture": 26,
+        "Institutions and infrastructure": 8,
+        "Rivers and physical geography": 23,
+        "History and freedom movement": 95,
+        "Wildlife and environment": 26,
+        "Agriculture, industries and ODOP": 100,
+        "Heritage and important places": 66
+      },
+      "formats": {
+        "admin_pair": 37,
+        "direct": 87,
+        "membership": 38,
+        "state_fact": 60,
+        "census_compare": 140,
+        "census_division": 55,
+        "census_value": 84,
+        "fact_pair": 84,
+        "fact_recall": 103,
+        "product_pair": 37,
+        "two_clue": 25
+      },
+      "answer_distribution": {
+        "D": 189,
+        "B": 184,
+        "A": 167,
+        "C": 210
+      },
+      "source_status": {
+        "reference_table_transcribed": 495,
+        "topic_reference_only_editorial_review_needed": 255
+      },
+      "old_exact_stem_matches": 0,
+      "old_id_collisions": 0,
+      "language_keys": [
+        "hi",
+        "en"
+      ],
+      "districts": 38,
+      "census_districts": 38
+    },
+    "UP": {
+      "count": 750,
+      "subtopics": {
+        "Districts and administration": 249,
+        "Census 2011 and demography": 85,
+        "Art, literature and culture": 32,
+        "Institutions and infrastructure": 15,
+        "Rivers and physical geography": 44,
+        "History and freedom movement": 68,
+        "Wildlife and environment": 32,
+        "Agriculture, industries and ODOP": 138,
+        "Heritage and important places": 87
+      },
+      "formats": {
+        "admin_pair": 75,
+        "direct": 171,
+        "membership": 75,
+        "state_fact": 55,
+        "census_compare": 85,
+        "fact_pair": 106,
+        "fact_recall": 120,
+        "two_clue": 63
+      },
+      "answer_distribution": {
+        "B": 211,
+        "D": 184,
+        "A": 180,
+        "C": 175
+      },
+      "source_status": {
+        "reference_table_transcribed": 452,
+        "topic_reference_only_editorial_review_needed": 298
+      },
+      "old_exact_stem_matches": 0,
+      "old_id_collisions": 0,
+      "language_keys": [
+        "hi",
+        "en"
+      ],
+      "districts": 75,
+      "census_districts": 71
+    }
+  },
+  "checks": "Unique ID; bilingual exact stems unique; no exact old stem matches; four distinct options in each language; same correct key; no Bengali script; full static HTML generated. No independent full fact audit, semantic deduplication, syllabus audit, or live deploy performed."
+}

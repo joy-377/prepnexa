@@ -1,0 +1,77 @@
+[
+  {
+    "id": "MTS",
+    "viewport": 390,
+    "questionCount": 90,
+    "minutes": [
+      45,
+      45
+    ],
+    "scoring": [
+      3,
+      2
+    ],
+    "rawDisplayedScore": 2,
+    "max": 150,
+    "stageBoundaryBackAndForwardGuard": true,
+    "paletteAutoClosedAtTransition": true,
+    "reloadPreservesStage": true,
+    "retakeSameIDs": true,
+    "backgroundTimeoutAllStages": true,
+    "errors": []
+  },
+  {
+    "id": "STENO|2026",
+    "viewport": 1024,
+    "questionCount": 200,
+    "minutes": [
+      30,
+      30,
+      60
+    ],
+    "scoring": [
+      0.75,
+      0.75,
+      0.75
+    ],
+    "rawDisplayedScore": 2.25,
+    "max": 200,
+    "stageBoundaryBackAndForwardGuard": true,
+    "paletteAutoClosedAtTransition": true,
+    "reloadPreservesStage": true,
+    "retakeSameIDs": true,
+    "backgroundTimeoutAllStages": true,
+    "errors": []
+  },
+  {
+    "id": "SELECTION|matric",
+    "viewport": 390,
+    "questionCount": 100,
+    "minutes": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "scoring": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "rawDisplayedScore": 6,
+    "max": 200,
+    "stageBoundaryBackAndForwardGuard": true,
+    "paletteAutoClosedAtTransition": true,
+    "reloadPreservesStage": true,
+    "retakeSameIDs": true,
+    "backgroundTimeoutAllStages": true,
+    "errors": []
+  },
+  {
+    "id": "NTPC|cbt2",
+    "questionCount": 120,
+    "duration": 90,
+    "manualSubmit": true
+  }
+]

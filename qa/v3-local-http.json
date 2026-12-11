@@ -1,0 +1,6 @@
+{
+  "urls": 872,
+  "without_redirect_and_html_parity": 872,
+  "local_missing_status": 404,
+  "limitations": "Local ordinary HTTP, neither Cloudflare preview nor Search Console. Header policy separately configured in _headers."
+}

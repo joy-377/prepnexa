@@ -1,0 +1,8 @@
+{
+  "passed": 3,
+  "tests": [
+    "UP PET Hindi preference; only UP-eligible new IDs; same language and answer after reload; one-step history",
+    "Daily opens immediately and resumes same 25 unique IDs and answer; confirms replacing different incomplete session",
+    "Real service worker precache and offline bank, reload with network off, progress and dark preference preserved"
+  ]
+}

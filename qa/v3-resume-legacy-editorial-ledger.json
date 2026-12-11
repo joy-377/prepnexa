@@ -1,0 +1,298 @@
+{
+  "MATH-PRACTICE-002843": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 6 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 6 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "9 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002844": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 16 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 16 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "24 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002845": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 4:7। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 4:7। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "32 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002846": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:9। বড়জন ছোটজনের চেয়ে 28 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:9। বড়জন ছোটজনের চেয়ে 28 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "35 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002847": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 8:11। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 8:11। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "40 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002848": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:8। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:8। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "20 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002849": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:9। বড়জন ছোটজনের চেয়ে 16 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:9। বড়জন ছোটজনের চেয়ে 16 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "20 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002850": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 4:7। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 4:7। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "20 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002851": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 4:7। বড়জন ছোটজনের চেয়ে 18 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 4:7। বড়জন ছোটজনের চেয়ে 18 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "24 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002852": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 8:11। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 8:11। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "24 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002853": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:8। বড়জন ছোটজনের চেয়ে 21 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:8। বড়জন ছোটজনের চেয়ে 21 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "35 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002854": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "18 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002855": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:9। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:9। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "30 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002856": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 7:10। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 7:10। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "21 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002857": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 8 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 8 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "12 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002858": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:8। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:8। বড়জন ছোটজনের চেয়ে 15 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "25 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002859": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 8:11। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 8:11। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "32 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002860": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 10 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 10 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "15 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002861": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 5:8। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 5:8। বড়জন ছোটজনের চেয়ে 24 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "40 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002862": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 8:11। বড়জন ছোটজনের চেয়ে 21 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 8:11। বড়জন ছোটজনের চেয়ে 21 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "56 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002863": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 4:7। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 4:7। বড়জন ছোটজনের চেয়ে 9 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "12 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002864": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 4:7। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 4:7। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "16 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002865": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 3:5। বড়জন ছোটজনের চেয়ে 14 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 3:5। বড়জন ছোটজনের চেয়ে 14 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "21 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "MATH-PRACTICE-002866": {
+    "status": "wording_clarified_key_preserved",
+    "previous_stem": "দুজনের বর্তমান বয়সের অনুপাত 7:10। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "current_stem": "ছোটজন ও বড়জনের বর্তমান বয়সের অনুপাত যথাক্রমে 7:10। বড়জন ছোটজনের চেয়ে 12 বছরের বড়। ছোটজনের বয়স কত?",
+    "computed_answer": "28 years",
+    "check": "Difference in age corresponds to the difference in ratio parts; existing worked method verified."
+  },
+  "CA-000006": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2165918&lang=2&reg=3",
+    "key": "C",
+    "explanation_changed": true,
+    "previous_explanation": "শপথের পর তিনি রাজ্যসভার পদাধিকারবলে চেয়ারম্যান হন।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000007": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?LID=1&PRID=2125359&RegID=3&lang=2&reg=48",
+    "key": "C",
+    "explanation_changed": true,
+    "previous_explanation": "প্রশ্নটি নির্দিষ্ট ঐতিহাসিক নিয়োগের তারিখ নিয়ে, বর্তমান পদাধিকারী নিয়ে নয়।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000028": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord",
+    "key": "C",
+    "explanation_changed": true,
+    "previous_explanation": "৭৮তম বিশ্ব স্বাস্থ্য পরিষদে চুক্তিটি গৃহীত হয়।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000043": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "D",
+    "explanation_changed": true,
+    "previous_explanation": "NISAR পৃথিবী পর্যবেক্ষণকেন্দ্রিক যৌথ মিশন।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000044": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "C",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000045": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "D",
+    "explanation_changed": true,
+    "previous_explanation": "এই মিশনটি ISRO-র LVM3 উৎক্ষেপণ তালিকার অংশ।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000046": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "B",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000047": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "C",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000048": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.isro.gov.in/LaunchMissions.html",
+    "key": "C",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000059": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.icc-cricket.com/news/live-india-new-zealand-chase-world-cup-glory",
+    "key": "C",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000060": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://www.icc-cricket.com/news/live-india-new-zealand-chase-world-cup-glory",
+    "key": "A",
+    "explanation_changed": true,
+    "previous_explanation": "ভারতের নিজস্ব মাটিতে ফাইনাল অনুষ্ঠিত হয়।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000061": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+    "key": "B",
+    "explanation_changed": true,
+    "previous_explanation": "স্পেন অতিরিক্ত সময়ে আর্জেন্টিনাকে পরাজিত করে।",
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000065": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "key": "B",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000066": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the",
+    "key": "A",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000067": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "key": "A",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  },
+  "CA-000068": {
+    "status": "source_answer_and_explanation_checked",
+    "source": "https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the",
+    "key": "C",
+    "explanation_changed": false,
+    "previous_explanation": null,
+    "source_checked_on": "2026-12-10"
+  }
+}

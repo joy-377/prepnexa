@@ -1,0 +1,16 @@
+{
+  "bank_questions": 18697,
+  "static_unique_ids": 18697,
+  "static_solved_pages": 692,
+  "visual_stems": 374,
+  "visual_options": 1184,
+  "hindi_additional_variants": 336,
+  "sitemap_urls": 872,
+  "static_link_checks": 37734,
+  "sitemap_urls_reachable_from_home_without_javascript": 872,
+  "missing_or_broken_internal_links": 0,
+  "max_html_bytes": 457307,
+  "coverage_percent": 100,
+  "held_by_this_build": 0,
+  "limitations": "Verifies local source-to-HTML parity and links, not editorial correctness, Google indexing, or V3 live production."
+}
