@@ -1,0 +1,14 @@
+{
+  "mid_set_anchor_and_initial_state": "PASS",
+  "answer_detail_and_record_adapter": "PASS",
+  "palette_search_saved_revisit": "PASS",
+  "read_all_and_completion": "PASS",
+  "correct_answer": "PASS",
+  "tablet_layout": "PASS",
+  "desktop_layout": "PASS",
+  "raw_reading": "PASS",
+  "bilingual_variant_switch": "PASS",
+  "original_chrome_reference": "PASS",
+  "scope": "Chromium set_content offline DOM fixture, mocked storage, inline local CSS and logo. No actual HTTP navigation or origin storage/PWA test.",
+  "page_errors": []
+}

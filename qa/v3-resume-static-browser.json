@@ -1,0 +1,532 @@
+{
+  "javascriptEnabled": false,
+  "scope": "Local candidate",
+  "subjects": 14,
+  "results": [
+    {
+      "path": "/subjects/bengali/bengali-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/computer/computer-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/current/current-t01/set-001/",
+      "width": 390,
+      "articles": 11,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/economy/economy-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/english/english-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/geo/geo-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/history/history-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/math/math-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/polity/polity-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/reason/reason-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/science/science-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/wb/wb-t01/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-002/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-003/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-004/",
+      "width": 390,
+      "articles": 10,
+      "additional_hindi": 10,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-002/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-003/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-004/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-005/",
+      "width": 390,
+      "articles": 11,
+      "additional_hindi": 11,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t04/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t05/set-001/",
+      "width": 390,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t06/set-001/",
+      "width": 390,
+      "articles": 13,
+      "additional_hindi": 13,
+      "status": 200
+    },
+    {
+      "path": "/subjects/bengali/bengali-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/computer/computer-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/current/current-t01/set-001/",
+      "width": 820,
+      "articles": 11,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/economy/economy-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/english/english-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/geo/geo-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/history/history-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/math/math-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/polity/polity-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/reason/reason-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/science/science-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/wb/wb-t01/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-002/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-003/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-004/",
+      "width": 820,
+      "articles": 10,
+      "additional_hindi": 10,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-002/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-003/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-004/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-005/",
+      "width": 820,
+      "articles": 11,
+      "additional_hindi": 11,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t04/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t05/set-001/",
+      "width": 820,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t06/set-001/",
+      "width": 820,
+      "articles": 13,
+      "additional_hindi": 13,
+      "status": 200
+    },
+    {
+      "path": "/subjects/bengali/bengali-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/computer/computer-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/current/current-t01/set-001/",
+      "width": 1440,
+      "articles": 11,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/economy/economy-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/english/english-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/geo/geo-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/history/history-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/math/math-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/polity/polity-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/reason/reason-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/science/science-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/wb/wb-t01/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 0,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-002/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-003/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-bihar/set-004/",
+      "width": 1440,
+      "articles": 10,
+      "additional_hindi": 10,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-002/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-003/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-004/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/gk/gk-up/set-005/",
+      "width": 1440,
+      "articles": 11,
+      "additional_hindi": 11,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t04/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t05/set-001/",
+      "width": 1440,
+      "articles": 30,
+      "additional_hindi": 30,
+      "status": 200
+    },
+    {
+      "path": "/subjects/hindi/hindi-t06/set-001/",
+      "width": 1440,
+      "articles": 13,
+      "additional_hindi": 13,
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "old_question_records_preserved_exactly": 18697,
+  "old_question_urls_unchanged": 18697,
+  "old_sitemap_urls_preserved": 872,
+  "added_question_records": 1500,
+  "protected_files_byte_identical": [
+    "_headers",
+    "_redirects",
+    "ads.txt",
+    "data/patterns.js",
+    "icons/icon-192.png",
+    "icons/icon-512.png",
+    "icons/icon.svg",
+    "icons/study-hero.svg",
+    "icons/study-hero.webp",
+    "manifest.webmanifest",
+    "robots.txt",
+    "style.css"
+  ],
+  "original_bank_count": 18697,
+  "merged_bank_count": 20197,
+  "translation_queue_questions": 17086,
+  "translation_queue_missing_entries": 31812,
+  "new_questions_needing_source_review": 553,
+  "browser_test": "BLOCKED: Chromium ERR_BLOCKED_BY_ADMINISTRATOR for local HTTP and offline fixture navigation. Node logic checks and source/HTML parity passed; not an actual browser pass.",
+  "release_status": "CANDIDATE — not production-ready; translation and factual review incomplete."
+}

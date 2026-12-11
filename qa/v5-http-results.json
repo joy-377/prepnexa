@@ -1,0 +1,6 @@
+{
+  "scope": "Python local HTTP HEAD, not Chromium/live Cloudflare",
+  "routes_checked": 2443,
+  "http_200": 2443,
+  "failures": []
+}

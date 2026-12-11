@@ -1,0 +1,82 @@
+[
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 320,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 360,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 390,
+    "status": "pass"
+  },
+  {
+    "test": "mock accordion, instructions, manual start, resume, result/review, one-step browser and app back/forward",
+    "viewport": 390,
+    "status": "pass"
+  },
+  {
+    "test": "Home → Target exam → subject → topic → practice and back",
+    "viewport": 390,
+    "status": "pass"
+  },
+  {
+    "test": "custom settings retained, profile/notifications and sidebar browser back",
+    "viewport": 390,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 430,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 768,
+    "status": "pass"
+  },
+  {
+    "test": "mock accordion, instructions, manual start, resume, result/review, one-step browser and app back/forward",
+    "viewport": 768,
+    "status": "pass"
+  },
+  {
+    "test": "Home → Target exam → subject → topic → practice and back",
+    "viewport": 768,
+    "status": "pass"
+  },
+  {
+    "test": "custom settings retained, profile/notifications and sidebar browser back",
+    "viewport": 768,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 1024,
+    "status": "pass"
+  },
+  {
+    "test": "home hero, custom card and collapsed tests layout",
+    "viewport": 1440,
+    "status": "pass"
+  },
+  {
+    "test": "mock accordion, instructions, manual start, resume, result/review, one-step browser and app back/forward",
+    "viewport": 1440,
+    "status": "pass"
+  },
+  {
+    "test": "Home → Target exam → subject → topic → practice and back",
+    "viewport": 1440,
+    "status": "pass"
+  },
+  {
+    "test": "custom settings retained, profile/notifications and sidebar browser back",
+    "viewport": 1440,
+    "status": "pass"
+  }
+]

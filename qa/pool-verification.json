@@ -1,0 +1,119 @@
+{
+  "allPatternCounts": {
+    "CLERK": 5,
+    "CHSL": 5,
+    "WBP": 5,
+    "RRB_D": 5,
+    "KP": 5,
+    "NTPC": 5,
+    "GD": 5,
+    "GD|hi": 5,
+    "RPF": 5,
+    "ALP": 5,
+    "WBSSC_C": 5,
+    "WBSSC_D": 5,
+    "FOOD": 5,
+    "TECH": 5,
+    "STENO": 5
+  },
+  "method": "Actual app.js mock pool, variant and set generation in Node VM, original and new data files; not a browser interaction or content audit",
+  "details": {
+    "WBSSC_C": {
+      "playableSets": 5,
+      "questionsEach": 60,
+      "time": 110,
+      "correct": 1,
+      "wrongDeduction": 0,
+      "sectionSizes": [
+        20,
+        10,
+        10,
+        20
+      ],
+      "pools": [
+        3183,
+        426,
+        1734,
+        2851
+      ],
+      "uniqueAcrossFive": 300,
+      "crossSetRepeatedOccurrences": 0
+    },
+    "WBSSC_D": {
+      "playableSets": 5,
+      "questionsEach": 40,
+      "time": 80,
+      "correct": 1,
+      "wrongDeduction": 0,
+      "sectionSizes": [
+        20,
+        10,
+        10
+      ],
+      "pools": [
+        2131,
+        1394,
+        364
+      ],
+      "uniqueAcrossFive": 200,
+      "crossSetRepeatedOccurrences": 0
+    },
+    "FOOD": {
+      "playableSets": 5,
+      "questionsEach": 100,
+      "time": 90,
+      "correct": 1,
+      "wrongDeduction": 0.25,
+      "sectionSizes": [
+        50,
+        50
+      ],
+      "pools": [
+        2661,
+        6407
+      ],
+      "uniqueAcrossFive": 500,
+      "crossSetRepeatedOccurrences": 0
+    },
+    "TECH": {
+      "playableSets": 5,
+      "questionsEach": 100,
+      "time": 90,
+      "correct": 1,
+      "wrongDeduction": 0.3333333333333333,
+      "sectionSizes": [
+        25,
+        25,
+        40,
+        10
+      ],
+      "pools": [
+        4592,
+        3808,
+        1295,
+        1712
+      ],
+      "uniqueAcrossFive": 500,
+      "crossSetRepeatedOccurrences": 0
+    },
+    "STENO": {
+      "playableSets": 5,
+      "questionsEach": 200,
+      "time": 120,
+      "correct": 1,
+      "wrongDeduction": 0.25,
+      "sectionSizes": [
+        50,
+        50,
+        100
+      ],
+      "pools": [
+        3808,
+        4844,
+        1009
+      ],
+      "uniqueAcrossFive": 1000,
+      "crossSetRepeatedOccurrences": 0
+    }
+  }
+}

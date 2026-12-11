@@ -1,0 +1,256 @@
+[
+  {
+    "id": "gk-bihar",
+    "name": "বিহার সাধারণ জ্ঞান",
+    "subtopics": [
+      {
+        "id": "gk-bihar-heritage",
+        "name": "ইতিহাস ও ঐতিহ্য",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-nature",
+        "name": "ভূগোল, পরিবেশ ও সংস্কৃতি",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-culture",
+        "name": "লোকসংস্কৃতি ও হস্তশিল্প",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-wetlands",
+        "name": "জলাভূমি ও জীববৈচিত্র্য",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-governance",
+        "name": "বিভাগ ও স্থানীয় স্বশাসন",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-infrastructure",
+        "name": "পরিকাঠামো ও প্রতিষ্ঠান",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-admin",
+        "name": "প্রশাসন, সীমানা ও জনসংখ্যা",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-economy",
+        "name": "কৃষি ও শিল্প",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-history",
+        "name": "প্রাচীন ইতিহাস ও প্রত্নতত্ত্ব",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-water",
+        "name": "নদী, জলাশয় ও সংরক্ষণ",
+        "target": 10
+      },
+      {
+        "id": "gk-bihar-b2-admin",
+        "name": "Districts and administration",
+        "names": {
+          "en": "Districts and administration",
+          "hi": "जिले और प्रशासन"
+        },
+        "target": 127
+      },
+      {
+        "id": "gk-bihar-b2-census",
+        "name": "Census 2011 and demography",
+        "names": {
+          "en": "Census 2011 and demography",
+          "hi": "जनगणना 2011 और जनसांख्यिकी"
+        },
+        "target": 279
+      },
+      {
+        "id": "gk-bihar-b2-culture",
+        "name": "Art, literature and culture",
+        "names": {
+          "en": "Art, literature and culture",
+          "hi": "कला, साहित्य और संस्कृति"
+        },
+        "target": 26
+      },
+      {
+        "id": "gk-bihar-b2-economy",
+        "name": "Institutions and infrastructure",
+        "names": {
+          "en": "Institutions and infrastructure",
+          "hi": "संस्थान और आधारभूत संरचना"
+        },
+        "target": 8
+      },
+      {
+        "id": "gk-bihar-b2-geography",
+        "name": "Rivers and physical geography",
+        "names": {
+          "en": "Rivers and physical geography",
+          "hi": "नदियाँ और भौतिक भूगोल"
+        },
+        "target": 23
+      },
+      {
+        "id": "gk-bihar-b2-history",
+        "name": "History and freedom movement",
+        "names": {
+          "en": "History and freedom movement",
+          "hi": "इतिहास और स्वतंत्रता आंदोलन"
+        },
+        "target": 95
+      },
+      {
+        "id": "gk-bihar-b2-nature",
+        "name": "Wildlife and environment",
+        "names": {
+          "en": "Wildlife and environment",
+          "hi": "वन्यजीव और पर्यावरण"
+        },
+        "target": 26
+      },
+      {
+        "id": "gk-bihar-b2-product",
+        "name": "Agriculture, industries and ODOP",
+        "names": {
+          "en": "Agriculture, industries and ODOP",
+          "hi": "कृषि, उद्योग और ओडीओपी"
+        },
+        "target": 100
+      },
+      {
+        "id": "gk-bihar-b2-tourism",
+        "name": "Heritage and important places",
+        "names": {
+          "en": "Heritage and important places",
+          "hi": "विरासत और महत्वपूर्ण स्थल"
+        },
+        "target": 66
+      }
+    ]
+  },
+  {
+    "id": "gk-up",
+    "name": "উত্তর প্রদেশ সাধারণ জ্ঞান",
+    "subtopics": [
+      {
+        "id": "gk-up-s01",
+        "name": "উত্তর প্রদেশের ইতিহাস, প্রশাসন ও ঐতিহ্য",
+        "target": 12
+      },
+      {
+        "id": "gk-up-s02",
+        "name": "উত্তর প্রদেশের ভূগোল, প্রকৃতি ও অর্থনীতি",
+        "target": 13
+      },
+      {
+        "id": "gk-up-s03",
+        "name": "স্থানীয় শিল্প, কৃষিপণ্য ও ODOP",
+        "target": 44
+      },
+      {
+        "id": "gk-up-s04",
+        "name": "জেলা, মণ্ডল ও অর্থনৈতিক অঞ্চল",
+        "target": 34
+      },
+      {
+        "id": "gk-up-s05",
+        "name": "নদী, বাঁধ ও সংরক্ষিত অঞ্চল",
+        "target": 16
+      },
+      {
+        "id": "gk-up-s06",
+        "name": "ঐতিহাসিক স্থাপনা ও সাংস্কৃতিক ঐতিহ্য",
+        "target": 12
+      },
+      {
+        "id": "gk-up-b2-admin",
+        "name": "Districts and administration",
+        "names": {
+          "en": "Districts and administration",
+          "hi": "जिले और प्रशासन"
+        },
+        "target": 249
+      },
+      {
+        "id": "gk-up-b2-census",
+        "name": "Census 2011 and demography",
+        "names": {
+          "en": "Census 2011 and demography",
+          "hi": "जनगणना 2011 और जनसांख्यिकी"
+        },
+        "target": 85
+      },
+      {
+        "id": "gk-up-b2-culture",
+        "name": "Art, literature and culture",
+        "names": {
+          "en": "Art, literature and culture",
+          "hi": "कला, साहित्य और संस्कृति"
+        },
+        "target": 32
+      },
+      {
+        "id": "gk-up-b2-economy",
+        "name": "Institutions and infrastructure",
+        "names": {
+          "en": "Institutions and infrastructure",
+          "hi": "संस्थान और आधारभूत संरचना"
+        },
+        "target": 15
+      },
+      {
+        "id": "gk-up-b2-geography",
+        "name": "Rivers and physical geography",
+        "names": {
+          "en": "Rivers and physical geography",
+          "hi": "नदियाँ और भौतिक भूगोल"
+        },
+        "target": 44
+      },
+      {
+        "id": "gk-up-b2-history",
+        "name": "History and freedom movement",
+        "names": {
+          "en": "History and freedom movement",
+          "hi": "इतिहास और स्वतंत्रता आंदोलन"
+        },
+        "target": 68
+      },
+      {
+        "id": "gk-up-b2-nature",
+        "name": "Wildlife and environment",
+        "names": {
+          "en": "Wildlife and environment",
+          "hi": "वन्यजीव और पर्यावरण"
+        },
+        "target": 32
+      },
+      {
+        "id": "gk-up-b2-product",
+        "name": "Agriculture, industries and ODOP",
+        "names": {
+          "en": "Agriculture, industries and ODOP",
+          "hi": "कृषि, उद्योग और ओडीओपी"
+        },
+        "target": 138
+      },
+      {
+        "id": "gk-up-b2-tourism",
+        "name": "Heritage and important places",
+        "names": {
+          "en": "Heritage and important places",
+          "hi": "विरासत और महत्वपूर्ण स्थल"
+        },
+        "target": 87
+      }
+    ]
+  }
+]

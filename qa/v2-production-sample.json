@@ -1,0 +1,17 @@
+{
+  "commit": "52eb74ec32fe9a4409ffe6dcbad645f3fc0649f5",
+  "sitemap_urls": 853,
+  "sitemap_exact_archive_sha256": "447e982ac3253a614c0a7030afd54d58b8946a7834bc6b3384f7859a0ccc0b5c",
+  "representative_first_hindi_get": {
+    "http": 200,
+    "initial_html_distinct_questions": 30,
+    "x_robots_noindex": false,
+    "canonical": "https://examheal.pages.dev/subjects/hindi/hindi-t01/set-001/",
+    "byte_equal_to_archive": true
+  },
+  "robots_txt": 200,
+  "ads_txt": 200,
+  "missing_route": 404,
+  "indexing_verified": false,
+  "v3_deployed": false
+}
