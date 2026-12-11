@@ -1,0 +1,4 @@
+# Core generator uses Python standard library only. QA:
+lxml>=5
+beautifulsoup4>=4.12
+playwright>=1.48

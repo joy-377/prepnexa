@@ -1,5 +1,5 @@
-const CACHE='examheal-v4-language-candidate-r1';
-const core=['./','./index.html','./style.css','./app.js','./data/catalog.js','./data/patterns.js','./manifest.webmanifest','./icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/study-hero.svg','./icons/study-hero.webp','./data/gk-states.js'];
+const CACHE='examheal-v5-interactive-review-r1';
+const core=['./','./index.html','./style.css','./app.js','./data/catalog.js','./data/patterns.js','./manifest.webmanifest','./icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/study-hero.svg','./icons/study-hero.webp','./data/gk-states.js','./assets/static-mcq.css','./assets/static-mcq.js'];
 const scope=new URL(self.registration.scope);const banks=['math','reason','science','history','geo','english','gk','polity','wb','bengali','economy','computer','current','hindi'].map(x=>new URL('data/'+x+'.js',scope).href);
 const cacheable=new Set([...core.map(x=>new URL(x,scope).href),...banks]);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(core)).then(()=>self.skipWaiting())));
